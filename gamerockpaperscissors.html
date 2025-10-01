@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <p>Rock Paper Scissors</p>
+    
+    <button 
+    onclick="
+    const randomNumber=Math.random();
+    let computerMove='';
+    let result='';
+
+    //Figure out computer's move
+    if(randomNumber>=0 && randomNumber <1/3 )
+    {
+         computerMove='Rock';
+    }
+    else if( randomNumber>=1/3 && randomNumber<2/3)
+    {
+        computerMove='Paper';
+    }
+    else
+    {
+       computerMove='Scissors';
+    }
+
+    //Calculate Result
+
+    if (computerMove=='Rock')
+    {
+        result='tie'
+    }
+    else if(computerMove=='Paper')
+    {
+        result='lose'
+    }
+    else{
+        result='win'
+    }
+
+    alert(`You chose Rock. Computer chose ${computerMove}. Result:${result}`)
+    ">Rock</button>
+
+<button> Paper </button>
+
+<button>Scissors</button>
+
+</body>
+
+<script>
+
+</script>
+</html>

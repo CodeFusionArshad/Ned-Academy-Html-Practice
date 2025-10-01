@@ -1,0 +1,37 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Rock Paper Sessior</h1>
+    <div>
+        <button 
+        onclick="
+         const randomNumber= Math.random();
+         let computerMove='';
+         if(randomNumber>=0 && randomNumber <1/3)
+         {
+            computerMove='rock'
+         }
+         else if(randomNumber>1/3 && randomNumber<2/3)
+         {
+            computerMove='paper'
+         }
+         else{
+            computerMove='Sessior'
+         }
+         console.log(computerMove);
+         
+            ">Rock</button>
+        <button>Paper</button>
+        <button>Sessior</button>
+    </div>
+</body>
+<script>
+//     let randomNumber = Math.floor(Math.random() * 100) + 1;
+// console.log(randomNumber);
+
+</script>
+</html>
